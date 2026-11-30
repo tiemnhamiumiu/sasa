@@ -468,6 +468,69 @@ const stories = [
     link: "ngontinh/67-vo-tan-ha-va-dai-ngan-ha.html",
     type: "ngontinh",
     desc: ``
+  },{
+    id: 68,
+    title: "Mẹ Ác Độc Xuyên Sách Nuôi Phản Diện Nhí",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/68-me-ac-doc-xuyen-sach-nuoi-phan-dien-nhi.png",
+    link: "ngontinh/68-me-ac-doc-xuyen-sach-nuoi-phan-dien-nhi.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 69,
+    title: "Nữ Thần Đạn Mạc Tìm Minh Quân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/69-nu-than-dan-mac-tim-minh-quan.png",
+    link: "cotrang/69-nu-than-dan-mac-tim-minh-quan.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 70,
+    title: "Huynh Ta Là Hoàng Đế, Ta Mở Tiệm Trà Sữa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/70-huynh-ta-la-hoang-de-ta-mo-tiem-tra-sua.png",
+    link: "cotrang/70-huynh-ta-la-hoang-de-ta-mo-tiem-tra-sua.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 71,
+    title: "Kiếp Này Vẫn Là Ông Già Nhà Tôi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/71-kiep-nay-van-la-ong-gia-nha-toi.png",
+    link: "ngontinh/71-kiep-nay-van-la-ong-gia-nha-toi.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 72,
+    title: "Ta Sinh Mèo Con, Hoàng Thượng Là Mèo Đen",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/72-ta-sinh-meo-con-hoang-thuong-la-meo-den.png",
+    link: "cotrang/72-ta-sinh-meo-con-hoang-thuong-la-meo-den.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 73,
+    title: "Xuyên Thành Ác Nữ Phụ, Vương Gia Nghe Hết Tiếng Lòng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/73-xuyen-thanh-ac-nu-phu-vuong-gia-nghe-het-tieng-long.png",
+    link: "cotrang/73-xuyen-thanh-ac-nu-phu-vuong-gia-nghe-het-tieng-long.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 74,
+    title: "Nữ Phụ Độc Ác Không Thể Đóng Máy",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/74-nu-phu-doc-ac-khong-the-dong-may.png",
+    link: "ngontinh/74-nu-phu-doc-ac-khong-the-dong-may.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 74,
+    title: "Làm Phản Diện Để Được Long Vương Giết",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/75-lam-phan-dien-de-duoc-long-vuong-giet.png",
+    link: "namtan/75-lam-phan-dien-de-duoc-long-vuong-giet.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 76,
+    title: "Hoán Hồn Báo Ứng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/76-hoan-hon-bao-ung.png",
+    link: "cotrang/76-hoan-hon-bao-ung.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
