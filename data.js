@@ -518,7 +518,7 @@ const stories = [
     type: "ngontinh",
     desc: ``
   },{
-    id: 74,
+    id: 75,
     title: "Làm Phản Diện Để Được Long Vương Giết",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/75-lam-phan-dien-de-duoc-long-vuong-giet.png",
     link: "namtan/75-lam-phan-dien-de-duoc-long-vuong-giet.html",
