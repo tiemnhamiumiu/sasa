@@ -10,7 +10,7 @@
     content="width=device-width, initial-scale=1.0"
   >
 
-  <title>Truyện Mới Miu Miu</title>
+  <title>Phim Mới Sasa Home</title>
 
   <link
     rel="stylesheet"
@@ -39,7 +39,9 @@
   <a href="dammy.html">
     Đam mỹ
   </a>
-
+<a href="namtan.html">
+    Nam Tần
+  </a>
     <a href="cotrang.html">Cổ trang</a>
   <a href="https://tiemnhamiumiu.neocities.org/" id="xoiThitLink">Xôi Thịt</a>
 
@@ -54,7 +56,7 @@
   text-align:center;
   color:#ff5722;
 ">
-  TRUYỆN MỚI
+  Phim MỚI
 </h1>
 
 
@@ -67,7 +69,7 @@
   <input
     type="text"
     id="search"
-    placeholder="🔍 Tìm Tên Hoặc Số Truyện"
+    placeholder="🔍 Tìm Tên Hoặc Số Phim"
     autocomplete="off"
   >
 
@@ -151,8 +153,8 @@ stories.forEach(
 /* ==================================================
    RENDER TỪNG ĐỢT
 
-   Thay vì vẽ 1102 truyện cùng lúc, chỉ vẽ
-   PAGE_SIZE truyện đầu. Cuộn xuống gần cuối
+   Thay vì vẽ 1102 Phim cùng lúc, chỉ vẽ
+   PAGE_SIZE Phim đầu. Cuộn xuống gần cuối
    thì tự vẽ thêm đợt tiếp theo.
 ================================================== */
 
@@ -162,7 +164,7 @@ let currentData = [];
 let shown = 0;
 
 
-/* ---------- 1 thẻ truyện ---------- */
+/* ---------- 1 thẻ Phim ---------- */
 
 function makeCard(item) {
 
@@ -188,7 +190,7 @@ function makeCard(item) {
       <div class="view-count"></div>
 
 
-      <!-- TÊN TRUYỆN -->
+      <!-- TÊN Phim -->
 
       <h2>${item.title}</h2>
 
@@ -321,8 +323,8 @@ render(
 /* ==================================================
    TÌM KIẾM THEO:
 
-   1. TÊN TRUYỆN
-   2. ID TRUYỆN
+   1. TÊN Phim
+   2. ID Phim
 
    Tìm trên toàn bộ danh sách, kết quả
    cũng hiện theo từng đợt.
@@ -426,7 +428,7 @@ search.addEventListener(
 
       <img
     src="codetruyen/icon.jpg"
-    alt="Truyện Mới Miu Miu"
+    alt="Phim Mới Sasa Home"
     class="xoi-thit-icon"
   >
 

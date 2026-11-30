@@ -10,7 +10,7 @@
     content="width=device-width, initial-scale=1.0"
   >
 
-  <title>Tiệm Nhà Miu Miu</title>
+  <title>Tiệm Nhà Sasa Home</title>
 
   <link
     rel="stylesheet"
@@ -152,13 +152,13 @@ const detail =
 
 
 /* ==================================================
-   KHÔNG TÌM THẤY TRUYỆN
+   KHÔNG TÌM THẤY Phim
 ================================================== */
 
 if (!story) {
 
   document.title =
-    "Không tìm thấy truyện - Tiệm Nhà Miu Miu";
+    "Không tìm thấy Phim - Tiệm Nhà Sasa Home";
 
   detail.innerHTML = `
 
@@ -169,7 +169,7 @@ if (!story) {
     ">
 
       <h1>
-        ❌ Không tìm thấy truyện
+        ❌ Không tìm thấy Phim
       </h1>
 
     </div>
@@ -180,7 +180,7 @@ if (!story) {
 
 
 /* ==================================================
-   CÓ TRUYỆN
+   CÓ Phim
 ================================================== */
 
 else {
@@ -260,11 +260,11 @@ else {
 
 
   /* ==================================================
-     ĐỔI TITLE TAB THEO TÊN TRUYỆN (LỌC THEO ID)
+     ĐỔI TITLE TAB THEO TÊN Phim (LỌC THEO ID)
   ================================================== */
 
   document.title =
-    story.title + " - Tiệm Nhà Miu Miu";
+    story.title + " - Tiệm Nhà Sasa Home";
 
 
   /* ==================================================
@@ -290,7 +290,7 @@ else {
       <div class="detail-info">
 
 
-        <!-- TÊN TRUYỆN -->
+        <!-- TÊN Phim -->
 
         <h1>
           ${story.title}
@@ -374,7 +374,7 @@ else {
 
       <img
     src="codetruyen/icon.jpg"
-    alt="Truyện Mới Miu Miu"
+    alt="Phim Mới Sasa Home"
     class="xoi-thit-icon"
   >
 
@@ -505,7 +505,7 @@ xoiThitPopup.addEventListener(
 
 </script>
 <script src="../codetruyen/script.js"></script>
-<!-- ==================================================
+<script src="../codetruyen/phim.js"></script><!-- ==================================================
      BẢNG YÊU CẦU MỞ BẰNG CHROME / SAFARI
      (khi đang mở trong trình duyệt Facebook / Messenger)
 ================================================== -->
@@ -639,7 +639,7 @@ xoiThitPopup.addEventListener(
         <div class="movie-popup-title">Bạn đang mở bằng trình duyệt Facebook</div>
         <div class="movie-popup-text">
           Trình duyệt trong Facebook / Messenger <strong>không ghi nhận được quảng cáo Shopee</strong>,
-          nên bạn sẽ không mở khóa được truyện.
+          nên bạn sẽ không mở khóa được Phim.
           Hãy chuyển sang Chrome / Safari để xem bình thường.
         </div>
         <div class="movie-popup-steps">

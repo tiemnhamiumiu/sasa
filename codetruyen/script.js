@@ -1,7 +1,7 @@
 /* =========================================================
    PHIM.JS - TRANG XEM PHIM (YouTube hoặc file .mp4 / archive.org)
 
-   Dựng lại từ script.js + audio.js của web truyện:
+   Dựng lại từ script.js + audio.js của web Phim:
    - Player HIỆN HÌNH trong thẻ phim (điều khiển tự làm)
      + Link YouTube  -> dùng YouTube IFrame API
      + Link .mp4 / archive.org -> dùng thẻ <video>

@@ -33,7 +33,7 @@
 
 
     /* =========================================================
-       XÁC ĐỊNH ID TRUYỆN
+       XÁC ĐỊNH ID Phim
 
        Ưu tiên ?id=123
 
@@ -1090,7 +1090,7 @@
         return seconds;
     }
 
-    /* Dạng số giây như 777 (truyện cũ) */
+    /* Dạng số giây như 777 (Phim cũ) */
     const num = parseFloat(value);
 
     return Number.isFinite(num) ? num : 0;
@@ -2147,7 +2147,7 @@ let markerSeconds =
                 storyNameEl.textContent.trim()
             ) ||
             document.title ||
-            "Nghe truyện audio";
+            "Nghe Phim audio";
 
 
         navigator.mediaSession.metadata =
@@ -2157,7 +2157,7 @@ let markerSeconds =
                     title,
 
                 artist:
-                    "Nghe truyện online"
+                    "Nghe Phim online"
 
             });
 
@@ -3193,9 +3193,9 @@ let markerSeconds =
 
 
     /* =========================================================
-       LƯU AUDIO NGAY KHI RỜI KHỎI TRANG TRUYỆN
+       LƯU AUDIO NGAY KHI RỜI KHỎI TRANG Phim
 
-       Khi người đọc bấm Trang chủ / thể loại / truyện khác,
+       Khi người đọc bấm Trang chủ / thể loại / Phim khác,
        trình duyệt có thể chuyển trang trước khi pagehide chạy.
        Vì vậy lưu ngay trong click nội bộ.
     ========================================================= */
