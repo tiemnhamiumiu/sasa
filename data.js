@@ -552,6 +552,48 @@ const stories = [
     link: "cotrang/79-nha-hoan-the-ga-thanh-phu-nhan.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 80,
+    title: "Thiên Kim Giả Phá Sản Bất Thành",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/80-thien-kim-gia-pha-san-bat-thanh.png",
+    link: "ngontinh/80-thien-kim-gia-pha-san-bat-thanh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 81,
+    title: "Cự Tuyệt Cám Dỗ, Phế Vật Thành Trưởng Lão",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/81-cu-tuyet-cam-do-phe-vat-thanh-truong-lao.png",
+    link: "namtan/81-cu-tuyet-cam-do-phe-vat-thanh-truong-lao.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 82,
+    title: "Nữ Tướng Phá Vân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/82-nu-tuong-pha-van.png",
+    link: "cotrang/82-nu-tuong-pha-van.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 83,
+    title: "Thiên Kim Giả Không Dễ Chọc",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/83-thien-kim-gia-khong-de-choc.png",
+    link: "ngontinh/83-thien-kim-gia-khong-de-choc.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 84,
+    title: "Tạp Dịch Vô Linh Căn Là Hộ Đạo Tôn Giả",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/84-tap-dich-vo-linh-can-la-ho-dao-ton-gia.png",
+    link: "namtan/84-tap-dich-vo-linh-can-la-ho-dao-ton-gia.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 85,
+    title: "Thần Nữ Hóa Vịt Gả Cho Ma Tôn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/85-than-nu-hoa-vit-ga-cho-ma-ton.png",
+    link: "cotrang/85-than-nu-hoa-vit-ga-cho-ma-ton.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
