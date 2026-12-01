@@ -531,6 +531,27 @@ const stories = [
     link: "cotrang/76-hoan-hon-bao-ung.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 77,
+    title: "Kiếp Này Đến Lượt Tôi Theo Đuổi Cậu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/77-kiep-nay-den-luot-toi-theo-duoi-cau.png",
+    link: "ngontinh/77-kiep-nay-den-luot-toi-theo-duoi-cau.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 78,
+    title: "Ngư Dân Nghèo Nhặt Được Long Vương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/78-ngu-dan-ngheo-nhat-duoc-long-vuong.png",
+    link: "namtan/78-ngu-dan-ngheo-nhat-duoc-long-vuong.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 79,
+    title: "Nha Hoàn Thế Gả Thành Phu Nhân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/79-nha-hoan-the-ga-thanh-phu-nhan.png",
+    link: "cotrang/79-nha-hoan-the-ga-thanh-phu-nhan.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
