@@ -594,6 +594,27 @@ const stories = [
     link: "cotrang/85-than-nu-hoa-vit-ga-cho-ma-ton.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 86,
+    title: "Kiếp Này Tôi Chọn Chú Cún Vui Vẻ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/86-kiep-nay-toi-chon-chu-cun-vui-ve.png",
+    link: "ngontinh/86-kiep-nay-toi-chon-chu-cun-vui-ve.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 87,
+    title: "Cơm Mềm Ăn Cứng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/87-com-mem-an-cung.png",
+    link: "namtan/87-com-mem-an-cung.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 88,
+    title: "Xuyên Không Làm Vợ Béo Của Vương Gia Mù",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/88-xuyen-khong-lam-vo-beo-cua-vuong-gia-mu.png",
+    link: "cotrang/88-xuyen-khong-lam-vo-beo-cua-vuong-gia-mu.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
