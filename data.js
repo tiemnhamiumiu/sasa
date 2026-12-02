@@ -615,6 +615,48 @@ const stories = [
     link: "cotrang/88-xuyen-khong-lam-vo-beo-cua-vuong-gia-mu.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 89,
+    title: "Chữ Ký Không Phải Của Tôi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/89-chu-ky-khong-phai-cua-toi.png",
+    link: "ngontinh/89-chu-ky-khong-phai-cua-toi.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 90,
+    title: "Kiếp Này Tôi Chọn 300 Triệu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/90-kiep-nay-toi-chon-300-trieu.png",
+    link: "namtan/90-kiep-nay-toi-chon-300-trieu.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 91,
+    title: "Gả Cho Thợ Săn Có Không Gian",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/91-ga-cho-tho-san-co-khong-gian.png",
+    link: "cotrang/91-ga-cho-tho-san-co-khong-gian.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 92,
+    title: "Xuyên Thành Vợ Đại Phản Diện",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/92-xuyen-thanh-vo-dai-phan-dien.png",
+    link: "ngontinh/92-xuyen-thanh-vo-dai-phan-dien.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 93,
+    title: "Phế Thánh Tử Nuôi Heo Nuốt Kiếm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/93-phe-thanh-tu-nuoi-heo-nuot-kiem.png",
+    link: "namtan/93-phe-thanh-tu-nuoi-heo-nuot-kiem.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 94,
+    title: "Song Thù Đổi Gả Phá Tử Cục",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/94-song-thu-doi-ga-pha-tu-cuc.png",
+    link: "cotrang/94-song-thu-doi-ga-pha-tu-cuc.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
