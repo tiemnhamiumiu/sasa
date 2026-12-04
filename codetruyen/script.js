@@ -29,14 +29,14 @@
     ===================================================== */
 
     /* url = link BÀI FACEBOOK (bài có thẻ xem trước s.shopee.vn) */
-    const FACEBOOK_ADS = {
+const FACEBOOK_ADS = {
         shopee: {
             title: "Quảng cáo Shopee",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0oGxJ4cZP9rLy8zbL8e7h3CGmupduvHwz7UZ1yMzAWjqEgMLtWYVGP2zSbTwtFLj1l&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0RpWLk9uujraDrrgUHKx2pawAitD1eM5mFxVN7rRyySsrhDuzGT4LZi2NyduCjEdbl&id=61594034743775"
         },
         shopeefood: {
             title: "Quảng cáo ShopeeFood",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02StRh292fB9RfQUyaGnuS46usdnnenYNzFhQtoeNr5uWMPqVXuXiCkYnC4Kmn5GAql&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0rPhULyCnxotFng9r1doWannagDd499ZCuh38AWKJt2ovMyrbcYNEQiERXKEkQcmVl&id=61594034743775"
         }
     };
 

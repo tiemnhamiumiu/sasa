@@ -657,6 +657,69 @@ const stories = [
     link: "cotrang/94-song-thu-doi-ga-pha-tu-cuc.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 95,
+    title: "Trọng Sinh, Tôi Theo Đuổi Trùm Trường",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/95-trong-sinh-toi-theo-duoi-trum-truong.png",
+    link: "ngontinh/95-trong-sinh-toi-theo-duoi-trum-truong.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 96,
+    title: "Gã Tóc Vàng Nuôi Ra Thủ Khoa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/96-ga-toc-vang-nuoi-ra-thu-khoa.png",
+    link: "namtan/96-ga-toc-vang-nuoi-ra-thu-khoa.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 97,
+    title: "Gả Cho Nhiếp Chính Vương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/97-ga-cho-nhiep-chinh-vuong.png",
+    link: "cotrang/97-ga-cho-nhiep-chinh-vuong.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 98,
+    title: "Cây Hồng Hẻm Phong Lâm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/98-cay-hong-hem-phong-lam.png",
+    link: "ngontinh/98-cay-hong-hem-phong-lam.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 99,
+    title: "Thánh Nhân Trong Viện Tâm Thần",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/99-thanh-nhan-trong-vien-tam-than.png",
+    link: "namtan/99-thanh-nhan-trong-vien-tam-than.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 100,
+    title: "Công Chúa Nhỏ Của Ma Tôn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/100-cong-chua-nho-cua-ma-ton.png",
+    link: "cotrang/100-cong-chua-nho-cua-ma-ton.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 101,
+    title: "Thiên Kim Thật Là Mãnh Nữ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/101-thien-kim-that-la-manh-nu.png",
+    link: "ngontinh/101-thien-kim-that-la-manh-nu.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 102,
+    title: "Bàn Tay Vàng Bắt Lời Nói Dối",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/102-ban-tay-vang-bat-loi-noi-doi.png",
+    link: "namtan/102-ban-tay-vang-bat-loi-noi-doi.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 103,
+    title: "Hồng Tuyến Của Chưởng Ấn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/103-hong-tuyen-cua-chuong-an.png",
+    link: "cotrang/103-hong-tuyen-cua-chuong-an.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
