@@ -720,6 +720,27 @@ const stories = [
     link: "cotrang/103-hong-tuyen-cua-chuong-an.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 104,
+    title: "Trọng Sinh Không Làm Tiểu Thư Giả",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/104-trong-sinh-khong-lam-tieu-thu-gia.png",
+    link: "ngontinh/104-trong-sinh-khong-lam-tieu-thu-gia.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 105,
+    title: "Thợ Độ Xe Bàn Tay Thần",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/105-tho-do-xe-ban-tay-than.png",
+    link: "namtan/105-tho-do-xe-ban-tay-than.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 106,
+    title: "Trọng Sinh Báo Thù Phủ Tướng Quân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/106-trong-sinh-bao-thu-phu-tuong-quan.png",
+    link: "cotrang/106-trong-sinh-bao-thu-phu-tuong-quan.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
