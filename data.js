@@ -741,6 +741,48 @@ const stories = [
     link: "cotrang/106-trong-sinh-bao-thu-phu-tuong-quan.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 107,
+    title: "Chuyến Xe Dệt Kim Hoàng Hôn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/107-chuyen-xe-det-kim-hoang-hon.png",
+    link: "ngontinh/107-chuyen-xe-det-kim-hoang-hon.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 108,
+    title: "Trọng Sinh Đoạt Lại Chí Tôn Cốt",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/108-trong-sinh-doat-lai-chi-ton-cot.png",
+    link: "namtan/108-trong-sinh-doat-lai-chi-ton-cot.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 109,
+    title: "Thuê Phu Quân Trạng Nguyên",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/109-thue-phu-quan-trang-nguyen.png",
+    link: "cotrang/109-thue-phu-quan-trang-nguyen.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 110,
+    title: "Hợp Đồng Mẹ Kế 500 Vạn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/110-hop-dong-me-ke-500-van.png",
+    link: "ngontinh/110-hop-dong-me-ke-500-van.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 111,
+    title: "Tổ Trưởng Thuê Nhầm Nữ Tổng Tài",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/111-to-truong-thue-nham-nu-tong-tai.png",
+    link: "namtan/111-to-truong-thue-nham-nu-tong-tai.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 112,
+    title: "Xuyên Sách Dỗ Ma Đầu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/112-xuyen-sach-do-ma-dau.png",
+    link: "cotrang/112-xuyen-sach-do-ma-dau.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
