@@ -783,6 +783,69 @@ const stories = [
     link: "cotrang/112-xuyen-sach-do-ma-dau.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 113,
+    title: "Hải Vương Vọng Hải Dữ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/113-hai-vuong-vong-hai-du.png",
+    link: "ngontinh/113-hai-vuong-vong-hai-du.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 114,
+    title: "Phản Diện Lắm Lời Dạy Cô Bạn Câm Mở Lời",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/114-phan-dien-lam-loi-day-co-ban-cam-mo-loi.png",
+    link: "namtan/114-phan-dien-lam-loi-day-co-ban-cam-mo-loi.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 115,
+    title: "Thiếu Khanh Đại Nhân Xin Ở Rể",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/115-mua-xuan-gia-trong-nguc-tuyet.png",
+    link: "cotrang/115-mua-xuan-gia-trong-nguc-tuyet.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 116,
+    title: "Trọng Sinh Gả Thiếu Gia Hào Môn, Chị Hai Trả Đũa Cả Nhà",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/116-trong-sinh-ga-thieu-gia-hao-mon-chi-hai-tra-dua-ca-nha.png",
+    link: "ngontinh/116-trong-sinh-ga-thieu-gia-hao-mon-chi-hai-tra-dua-ca-nha.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 117,
+    title: "Mẹ Tôi Là Hệ Thống",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/117-me-toi-la-he-thong.png",
+    link: "namtan/117-me-toi-la-he-thong.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 118,
+    title: "Gian Tướng Giữ Linh Cho Vong Thê",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/118-gian-tuong-giu-linh-cho-vong-the.png",
+    link: "cotrang/118-gian-tuong-giu-linh-cho-vong-the.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 119,
+    title: "Chứng Cứ Đến Trước Nước Mắt",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/119-chung-cu-den-truoc-nuoc-mat.png",
+    link: "ngontinh/119-chung-cu-den-truoc-nuoc-mat.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 120,
+    title: "Thiếu Gia Nghèo Tiêu 500 Vạn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/120-thieu-gia-ngheo-tieu-500-van.png",
+    link: "namtan/120-thieu-gia-ngheo-tieu-500-van.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 121,
+    title: "Thiếu Khanh Đại Nhân Xin Ở Rể",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/121-thieu-khanh-dai-nhan-xin-o-re.png",
+    link: "cotrang/121-thieu-khanh-dai-nhan-xin-o-re.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
