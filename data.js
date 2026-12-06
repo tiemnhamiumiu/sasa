@@ -799,7 +799,7 @@ const stories = [
     desc: ``
   },{
     id: 115,
-    title: "Thiếu Khanh Đại Nhân Xin Ở Rể",
+    title: "Mùa Xuân Giả Trong Ngục Tuyết",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/115-mua-xuan-gia-trong-nguc-tuyet.png",
     link: "cotrang/115-mua-xuan-gia-trong-nguc-tuyet.html",
     type: "cotrang",
