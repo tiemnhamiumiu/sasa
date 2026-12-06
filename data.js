@@ -798,7 +798,7 @@ const stories = [
     type: "namtan",
     desc: ``
   },{
-    id: 115,
+    id: 121,
     title: "Mùa Xuân Giả Trong Ngục Tuyết",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/115-mua-xuan-gia-trong-nguc-tuyet.png",
     link: "cotrang/115-mua-xuan-gia-trong-nguc-tuyet.html",
@@ -819,7 +819,7 @@ const stories = [
     type: "namtan",
     desc: ``
   },{
-    id: 118,
+    id: 115,
     title: "Gian Tướng Giữ Linh Cho Vong Thê",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/118-gian-tuong-giu-linh-cho-vong-the.png",
     link: "cotrang/118-gian-tuong-giu-linh-cho-vong-the.html",
@@ -840,7 +840,7 @@ const stories = [
     type: "namtan",
     desc: ``
   },{
-    id: 121,
+    id: 118,
     title: "Thiếu Khanh Đại Nhân Xin Ở Rể",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/121-thieu-khanh-dai-nhan-xin-o-re.png",
     link: "cotrang/121-thieu-khanh-dai-nhan-xin-o-re.html",
