@@ -846,6 +846,69 @@ const stories = [
     link: "cotrang/121-mua-xuan-gia-trong-nguc-tuyet.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 122,
+    title: "Thiên Kim Thật Bị Cả Nhà Nghe Trộm Tiếng Lòng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/122-thien-kim-that-bi-ca-nha-nghe-trom-tieng-long.png",
+    link: "ngontinh/122-thien-kim-that-bi-ca-nha-nghe-trom-tieng-long.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 123,
+    title: "Chàng Rể Giấu Nghề Của Tiểu Thư Trăm Tỷ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/123-chang-re-giau-nghe-cua-tieu-thu-tram-ty.png",
+    link: "namtan/123-chang-re-giau-nghe-cua-tieu-thu-tram-ty.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 124,
+    title: "Thiên Kim Thật Là Ma Tôn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/124-thien-kim-that-la-ma-ton.png",
+    link: "cotrang/124-thien-kim-that-la-ma-ton.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 125,
+    title: "Mất Trí Nhớ, Tôi Theo Đuổi Lại Bác Sĩ Cao Lãnh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/125-mat-tri-nho-toi-theo-duoi-lai-bac-si-cao-lanh.png",
+    link: "ngontinh/125-mat-tri-nho-toi-theo-duoi-lai-bac-si-cao-lanh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 126,
+    title: "Tu Tiên Hai Mươi Năm, Xuống Núi Vô Địch",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/126-tu-tien-hai-muoi-nam-xuong-nui-vo-dich.png",
+    link: "namtan/126-tu-tien-hai-muoi-nam-xuong-nui-vo-dich.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 127,
+    title: "Nhũ Mẫu Của Tiểu Giao Long",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/127-nhu-mau-cua-tieu-giao-long.png",
+    link: "cotrang/127-nhu-mau-cua-tieu-giao-long.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 128,
+    title: "Quân Sư Sa Lưới",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/128-quan-su-sa-luoi.png",
+    link: "ngontinh/128-quan-su-sa-luoi.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 129,
+    title: "Tiên Tôn Bước Qua Đêm Dài",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/129-tien-ton-buoc-qua-dem-dai.png",
+    link: "namtan/129-tien-ton-buoc-qua-dem-dai.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 130,
+    title: "Thế Tử Lỡ Yêu Nhầm Ngỗng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/130-the-tu-lo-yeu-nham-ngong.png",
+    link: "cotrang/130-the-tu-lo-yeu-nham-ngong.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
