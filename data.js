@@ -909,6 +909,69 @@ const stories = [
     link: "cotrang/130-the-tu-lo-yeu-nham-ngong.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 131,
+    title: "Ánh Sáng Của Hoắc Phu Nhân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/131-anh-sang-cua-hoac-phu-nhan.png",
+    link: "ngontinh/131-anh-sang-cua-hoac-phu-nhan.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 132,
+    title: "Công Chúa Vong Quốc Gả Cho Tài Xế Xe Tải",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/132-cong-chua-vong-quoc-ga-cho-tai-xe-xe-tai.png",
+    link: "namtan/132-cong-chua-vong-quoc-ga-cho-tai-xe-xe-tai.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 133,
+    title: "Giếng Cạn Có Tiếng Vọng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/133-gieng-can-co-tieng-vong.png",
+    link: "cotrang/133-gieng-can-co-tieng-vong.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 134,
+    title: "Công Chúa Tịch Biên, Hệ Thống Khóc Thét",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/134-cong-chua-tich-bien-he-thong-khoc-thet.png",
+    link: "ngontinh/134-cong-chua-tich-bien-he-thong-khoc-thet.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 135,
+    title: "Ván Cờ Hai Kiếp Của Sư Tôn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/135-van-co-hai-kiep-cua-su-ton.png",
+    link: "namtan/135-van-co-hai-kiep-cua-su-ton.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 136,
+    title: "Công Chúa Đông Hải Đòi Ăn Cơm Người",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/136-cong-chua-dong-hai-doi-an-com-nguoi.png",
+    link: "cotrang/136-cong-chua-dong-hai-doi-an-com-nguoi.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 137,
+    title: "Hôn Phu Đã Ở Bên Tôi Từ Nhỏ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/137-hon-phu-da-o-ben-toi-tu-nho.png",
+    link: "ngontinh/137-hon-phu-da-o-ben-toi-tu-nho.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 138,
+    title: "Tái Thế Tiên Tôn, Một Kiếm Chặn Ba Tông Sư",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/138-tai-the-tien-ton-mot-kiem-chan-ba-tong-su.png",
+    link: "namtan/138-tai-the-tien-ton-mot-kiem-chan-ba-tong-su.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 139,
+    title: "Xuyên Thành Nữ Phụ Ác Độc, Tôi Cưới Nam Chính",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/139-xuyen-thanh-nu-phu-ac-doc-toi-cuoi-nam-chinh.png",
+    link: "cotrang/139-xuyen-thanh-nu-phu-ac-doc-toi-cuoi-nam-chinh.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
