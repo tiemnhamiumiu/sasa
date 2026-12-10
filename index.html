@@ -158,7 +158,7 @@ stories.forEach(
    thì tự vẽ thêm đợt tiếp theo.
 ================================================== */
 
-const PAGE_SIZE = 40;
+const PAGE_SIZE = 18;
 
 let currentData = [];
 let shown = 0;
@@ -254,7 +254,7 @@ function fillViewport() {
 
   if (
     sentinel.getBoundingClientRect().top <
-    window.innerHeight + 800
+    window.innerHeight + 200
   ) {
 
     renderMore();
@@ -306,7 +306,7 @@ new IntersectionObserver(
 
   },
   {
-    rootMargin: "800px"
+    rootMargin: "200px"
   }
 ).observe(sentinel);
 

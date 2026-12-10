@@ -993,6 +993,48 @@ const stories = [
     link: "cotrang/142-trong-sinh-lam-vo-nhan-vuong.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 143,
+    title: "Thiên Kim Giả Về Nhà Nghèo, Cả Nhà Cưng Chiều",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/143-thien-kim-gia-ve-nha-ngheo-ca-nha-cung-chieu.png",
+    link: "ngontinh/143-thien-kim-gia-ve-nha-ngheo-ca-nha-cung-chieu.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 144,
+    title: "Ông Chủ Xưởng Nhỏ Đè Bẹp Tập Đoàn Lớn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/144-ong-chu-xuong-nho-de-bep-tap-doan-lon.png",
+    link: "namtan/144-ong-chu-xuong-nho-de-bep-tap-doan-lon.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 145,
+    title: "Xuyên Sách Gả Cho Đại Phản Diện",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/145-xuyen-sach-ga-cho-dai-phan-dien.png",
+    link: "cotrang/145-xuyen-sach-ga-cho-dai-phan-dien.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 146,
+    title: "Thiên Kim Thật Lập Quy Củ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/146-thien-kim-that-lap-quy-cu.png",
+    link: "ngontinh/146-thien-kim-that-lap-quy-cu.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 147,
+    title: "Thần Y Họ Diệp, Báo Thù Đế Đô",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/147-than-y-ho-diep-bao-thu-de-do.png",
+    link: "namtan/147-than-y-ho-diep-bao-thu-de-do.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 148,
+    title: "Chân Thiên Kim Tập Tước",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/148-chan-thien-kim-tap-tuoc.png",
+    link: "cotrang/148-chan-thien-kim-tap-tuoc.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
