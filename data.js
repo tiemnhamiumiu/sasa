@@ -972,6 +972,27 @@ const stories = [
     link: "cotrang/139-xuyen-thanh-nu-phu-ac-doc-toi-cuoi-nam-chinh.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 140,
+    title: "Thiên Kim Về Thành, Phượng Hoàng Nam Trắng Tay",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/140-thien-kim-ve-thanh-phuong-hoang-nam-trang-tay.png",
+    link: "ngontinh/140-thien-kim-ve-thanh-phuong-hoang-nam-trang-tay.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 141,
+    title: "Ngự Thú Sư Trùng Sinh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/141-ngu-thu-su-trung-sinh.png",
+    link: "namtan/141-ngu-thu-su-trung-sinh.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 142,
+    title: "Trọng Sinh Làm Vợ Nhàn Vương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/142-trong-sinh-lam-vo-nhan-vuong.png",
+    link: "cotrang/142-trong-sinh-lam-vo-nhan-vuong.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
