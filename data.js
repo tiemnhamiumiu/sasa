@@ -1035,6 +1035,69 @@ const stories = [
     link: "cotrang/148-chan-thien-kim-tap-tuoc.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 152,
+    title: "152 Hai Tháng Làm Idol Giả Trai",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/152-hai-thang-lam-idol-gia-trai.jpg",
+    link: "ngontinh/152-hai-thang-lam-idol-gia-trai.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 150,
+    title: "Thế Tử Trấn Bắc Phá Cục Hoàng Thành",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/150-the-tu-tran-bac-pha-cuc-hoang-thanh.jpg",
+    link: "namtan/150-the-tu-tran-bac-pha-cuc-hoang-thanh.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 151,
+    title: "Hoa Phòng Của Vương Phi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/151-hoa-phong-cua-vuong-phi.jpg",
+    link: "cotrang/151-hoa-phong-cua-vuong-phi.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 149,
+    title: "Cả Nhà Tôi Đều Có Bệnh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/149-ca-nha-toi-deu-co-benh.jpg",
+    link: "ngontinh/149-ca-nha-toi-deu-co-benh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 153,
+    title: "Một Kiếm Của Nho Tu Mở Đường Luân Hồi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/153-mot-kiem-cua-nho-tu-mo-duong-luan-hoi.jpg",
+    link: "namtan/153-mot-kiem-cua-nho-tu-mo-duong-luan-hoi.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 154,
+    title: "Tiệm Trà Sữa Giữa Sa Mạc Hạn Hán",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/154-tiem-tra-sua-giua-sa-mac-han-han.jpg",
+    link: "cotrang/154-tiem-tra-sua-giua-sa-mac-han-han.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 155,
+    title: "Lời Nhắn Từ Hai Mươi Năm Sau",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/155-loi-nhan-tu-hai-muoi-nam-sau.jpg",
+    link: "ngontinh/155-loi-nhan-tu-hai-muoi-nam-sau.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 156,
+    title: "Kiếp Này Tôi Che Mưa Cho Cậu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/156-kiep-nay-toi-che-mua-cho-cau.jpg",
+    link: "namtan/156-kiep-nay-toi-che-mua-cho-cau.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 157,
+    title: "Cha Nhặt Được Tiểu Tiên Liên",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/157-cha-nhat-duoc-tieu-tien-lien.jpg",
+    link: "cotrang/157-cha-nhat-duoc-tieu-tien-lien.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
