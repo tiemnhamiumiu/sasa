@@ -1098,6 +1098,69 @@ const stories = [
     link: "cotrang/157-cha-nhat-duoc-tieu-tien-lien.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 158,
+    title: "Kiếp Này Tôi Nuôi Chó Điên",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/158-kiep-nay-toi-nuoi-cho-dien.jpg",
+    link: "ngontinh/158-kiep-nay-toi-nuoi-cho-dien.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 159,
+    title: "Độ Kiếp Trở Về, Diệp Tuyền Một Kiếm Chém Tiên",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/159-do-kiep-tro-ve-diep-tuyen-mot-kiem-chem-tien.jpg",
+    link: "namtan/159-do-kiep-tro-ve-diep-tuyen-mot-kiem-chem-tien.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 160,
+    title: "Nương Tử Nhà Thợ Rèn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/160-nuong-tu-nha-tho-ren.jpg",
+    link: "cotrang/160-nuong-tu-nha-tho-ren.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 161,
+    title: "Bánh Quy Nhỏ Lật Xe Rồi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/161-banh-quy-nho-lat-xe-roi.jpg",
+    link: "ngontinh/161-banh-quy-nho-lat-xe-roi.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 162,
+    title: "Kiếp Này Tôi Không Ký",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/162-kiep-nay-toi-khong-ky.jpg",
+    link: "namtan/162-kiep-nay-toi-khong-ky.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 163,
+    title: "Bà Chủ Tiệm Quan Tài",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/163-ba-chu-tiem-quan-tai.jpg",
+    link: "cotrang/163-ba-chu-tiem-quan-tai.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 164,
+    title: "Thật Thiên Kim Hóa Phú Bà, Cả Nhà Tôi Nghe Hết Tiếng Lòng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/164-that-thien-kim-hoa-phu-ba-ca-nha-toi-nghe-het-tieng-long.jpg",
+    link: "ngontinh/164-that-thien-kim-hoa-phu-ba-ca-nha-toi-nghe-het-tieng-long.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 165,
+    title: "Nữ Linh Hoa Trong Chậu Của Quý Tổng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/165-nu-linh-hoa-trong-chau-cua-quy-tong.jpg",
+    link: "namtan/165-nu-linh-hoa-trong-chau-cua-quy-tong.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 166,
+    title: "Thiên Kim Giả Chỉ Muốn Làm Cá Muối",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/166-thien-kim-gia-chi-muon-lam-ca-muoi.jpg",
+    link: "cotrang/166-thien-kim-gia-chi-muon-lam-ca-muoi.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
