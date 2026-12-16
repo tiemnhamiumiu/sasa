@@ -1161,6 +1161,69 @@ const stories = [
     link: "cotrang/166-thien-kim-gia-chi-muon-lam-ca-muoi.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 167,
+    title: "Hôn Nhân Chớp Nhoáng Của Tổng Tài",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/167-hon-nhan-chop-nhoang-cua-tong-tai.jpg",
+    link: "ngontinh/167-hon-nhan-chop-nhoang-cua-tong-tai.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 168,
+    title: "Tuyệt Kiếm Tiên Lục Thần Một Kiếm Hỏi Trời Xanh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/168-tuyet-kiem-tien-luc-than-mot-kiem-hoi-troi-xanh.jpg",
+    link: "namtan/168-tuyet-kiem-tien-luc-than-mot-kiem-hoi-troi-xanh.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 169,
+    title: "Hầu Gia Giả Chết, Thiếu Phu Nhân Trọng Sinh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/169-hau-gia-gia-chet-thieu-phu-nhan-trong-sinh.jpg",
+    link: "cotrang/169-hau-gia-gia-chet-thieu-phu-nhan-trong-sinh.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 170,
+    title: "Mũi Kim Quế Hoa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/170-mui-kim-que-hoa.jpg",
+    link: "ngontinh/170-mui-kim-que-hoa.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 171,
+    title: "Rể Phế Vật Một Quyền Phá Kiếm Trận",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/171-re-phe-vat-mot-quyen-pha-kiem-tran.jpg",
+    link: "dammy/171-re-phe-vat-mot-quyen-pha-kiem-tran.html",
+    type: "dammy",
+    desc: ``
+  },{
+    id: 172,
+    title: "Ta Cưới Nam Chính Phản Diện",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/172-ta-cuoi-nam-chinh-phan-dien.jpg",
+    link: "cotrang/172-ta-cuoi-nam-chinh-phan-dien.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 173,
+    title: "Thùng Rác Tổng Tài Trả Thù",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/173-thung-rac-tong-tai-tra-thu.jpg",
+    link: "ngontinh/173-thung-rac-tong-tai-tra-thu.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 174,
+    title: "Lần Này Tôi Không Bỏ Lỡ Em",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/174-lan-nay-toi-khong-bo-lo-em.jpg",
+    link: "dammy/174-lan-nay-toi-khong-bo-lo-em.html",
+    type: "dammy",
+    desc: ``
+  },{
+    id: 175,
+    title: "Công Lược Thái Phó Đại Nhân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/175-cong-luoc-thai-pho-dai-nhan.jpg",
+    link: "cotrang/175-cong-luoc-thai-pho-dai-nhan.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
