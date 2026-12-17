@@ -1224,6 +1224,69 @@ const stories = [
     link: "cotrang/175-cong-luoc-thai-pho-dai-nhan.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 176,
+    title: "Tái Hôn Với Chồng Cũ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/176-tai-hon-voi-chong-cu.jpg",
+    link: "ngontinh/176-tai-hon-voi-chong-cu.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 177,
+    title: "Đại Sư Huynh Xuống Núi Nhận Con",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/177-dai-su-huynh-xuong-nui-nhan-con.jpg",
+    link: "namtan/177-dai-su-huynh-xuong-nui-nhan-con.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 178,
+    title: "Thái Hoàng Thái Hậu Trọng Sinh Hồi Cung",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/178-thai-hoang-thai-hau-trong-sinh-hoi-cung.jpg",
+    link: "cotrang/178-thai-hoang-thai-hau-trong-sinh-hoi-cung.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 179,
+    title: "Nữ Phụ Xuyên Sách Và Chủ Tịch Họ Tạ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/179-nu-phu-xuyen-sach-va-chu-tich-ho-ta.jpg",
+    link: "ngontinh/179-nu-phu-xuyen-sach-va-chu-tich-ho-ta.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 180,
+    title: "Lão Học Việc Là Đại Gia Số Một",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/180-lao-hoc-viec-la-dai-gia-so-mot.jpg",
+    link: "namtan/180-lao-hoc-viec-la-dai-gia-so-mot.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 181,
+    title: "Vạn Hồn Đồng, Thiếu Cung Chủ Trở Về",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/181-van-hon-dong-thieu-cung-chu-tro-ve.jpg",
+    link: "cotrang/181-van-hon-dong-thieu-cung-chu-tro-ve.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 182,
+    title: "Ác Nữ Phụ Bị Giang Thiếu Cưỡng Ép Yêu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/182-ac-nu-phu-bi-giang-thieu-cuong-ep-yeu.jpg",
+    link: "ngontinh/182-ac-nu-phu-bi-giang-thieu-cuong-ep-yeu.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 183,
+    title: "Thép Titan Kiếp Thứ Hai, Lâm Đông Dựng Lò Giữa Thập Niên Tám Mươi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/183-thep-titan-kiep-thu-hai-lam-dong-dung-lo-giua-thap-nien-tam-muoi.jpg",
+    link: "namtan/183-thep-titan-kiep-thu-hai-lam-dong-dung-lo-giua-thap-nien-tam-muoi.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 184,
+    title: "Tiểu Ký Chủ Cứu Rỗi Phản Diện",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/184-tieu-ky-chu-cuu-roi-phan-dien.jpg",
+    link: "cotrang/184-tieu-ky-chu-cuu-roi-phan-dien.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
