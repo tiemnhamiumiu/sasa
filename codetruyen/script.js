@@ -32,11 +32,11 @@
 const FACEBOOK_ADS = {
         shopee: {
             title: "Quảng cáo Shopee",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid032HAcwieoqHBBJHZmk77Qm2xY5j4RKzZiSp5D2VV5rx9pTuYXWQNpLyBnFThvJN5jl&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02UMcrJvWt6WCDfhDEDvS31YG9ckPAF4JGgU8zKDBGbpQpEkVT8yxP6j5NFBB95EPtl&id=61594034743775"
         },
         shopeefood: {
             title: "Quảng cáo ShopeeFood",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02b8tEMVgDKB1es5XGP7voZSvZXn7dLMA3WN3F9gXsywrznTG62ys9wDB9KrDpzV5sl&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid02T5uGv851SjFqMSf417AcwLWzvBF7vU3vDcFJepc7PumJpjCjZVo9Gbbg7kkAkXWrl&id=61594034743775"
         }
     };
 
