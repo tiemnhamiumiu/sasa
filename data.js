@@ -1298,8 +1298,8 @@ const stories = [
     id: 186,
     title: "Ba Năm Biệt Tích, Tôi Về Làm Tân Sinh Viên",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/186-ba-nam-biet-tich-toi-ve-lam-tan-sinh-vien.jpg",
-    link: "dammy/186-ba-nam-biet-tich-toi-ve-lam-tan-sinh-vien.html",
-    type: "dammy",
+    link: "namtan/186-ba-nam-biet-tich-toi-ve-lam-tan-sinh-vien.html",
+    type: "namtan",
     desc: ``
   },{
     id: 187,
@@ -1319,8 +1319,8 @@ const stories = [
     id: 189,
     title: "Thiên Tài Hào Môn, Cậu Chủ Thật Chỉ Muốn Làm Đề",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/189-thien-tai-hao-mon-cau-chu-that-chi-muon-lam-de.jpg",
-    link: "dammy/189-thien-tai-hao-mon-cau-chu-that-chi-muon-lam-de.html",
-    type: "dammy",
+    link: "namtan/189-thien-tai-hao-mon-cau-chu-that-chi-muon-lam-de.html",
+    type: "namtan",
     desc: ``
   },{
     id: 190,
@@ -1340,8 +1340,8 @@ const stories = [
     id: 192,
     title: "Hai Siêu Xe Một Học Tỷ",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/192-hai-sieu-xe-mot-hoc-ty.jpg",
-    link: "dammy/192-hai-sieu-xe-mot-hoc-ty.html",
-    type: "dammy",
+    link: "namtan/192-hai-sieu-xe-mot-hoc-ty.html",
+    type: "namtan",
     desc: ``
   },{
     id: 193,
