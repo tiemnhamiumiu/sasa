@@ -1287,6 +1287,69 @@ const stories = [
     link: "cotrang/184-tieu-ky-chu-cuu-roi-phan-dien.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 185,
+    title: "Bố Mẹ Tôi Là Khủng Long",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/185-bo-me-toi-la-khung-long.jpg",
+    link: "ngontinh/185-bo-me-toi-la-khung-long.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 186,
+    title: "Ba Năm Biệt Tích, Tôi Về Làm Tân Sinh Viên",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/186-ba-nam-biet-tich-toi-ve-lam-tan-sinh-vien.jpg",
+    link: "dammy/186-ba-nam-biet-tich-toi-ve-lam-tan-sinh-vien.html",
+    type: "dammy",
+    desc: ``
+  },{
+    id: 187,
+    title: "Đại Đương Gia Hắc Phong Trại Gả Vào Hầu Phủ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/187-dai-duong-gia-hac-phong-trai-ga-vao-hau-phu.jpg",
+    link: "cotrang/187-dai-duong-gia-hac-phong-trai-ga-vao-hau-phu.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 188,
+    title: "Làm Lại Một Đời, Chỉ Chọn Anh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/188-lam-lai-mot-doi-chi-chon-anh.jpg",
+    link: "ngontinh/188-lam-lai-mot-doi-chi-chon-anh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 189,
+    title: "Thiên Tài Hào Môn, Cậu Chủ Thật Chỉ Muốn Làm Đề",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/189-thien-tai-hao-mon-cau-chu-that-chi-muon-lam-de.jpg",
+    link: "dammy/189-thien-tai-hao-mon-cau-chu-that-chi-muon-lam-de.html",
+    type: "dammy",
+    desc: ``
+  },{
+    id: 190,
+    title: "Còn Trong Bụng Mẹ Ta Đã Gánh Cả Nhà",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/190-con-trong-bung-me-ta-da-ganh-ca-nha.jpg",
+    link: "cotrang/190-con-trong-bung-me-ta-da-ganh-ca-nha.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 191,
+    title: "Bé Cưng Của Anh Bùi Tổng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/191-be-cung-cua-anh-bui-tong.jpg",
+    link: "ngontinh/191-be-cung-cua-anh-bui-tong.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 192,
+    title: "Hai Siêu Xe Một Học Tỷ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/192-hai-sieu-xe-mot-hoc-ty.jpg",
+    link: "dammy/192-hai-sieu-xe-mot-hoc-ty.html",
+    type: "dammy",
+    desc: ``
+  },{
+    id: 193,
+    title: "Nông Nữ Vác Cuốc Tu Tiên",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/193-nong-nu-vac-cuoc-tu-tien.jpg",
+    link: "cotrang/193-nong-nu-vac-cuoc-tu-tien.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
