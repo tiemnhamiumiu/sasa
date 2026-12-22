@@ -1193,8 +1193,8 @@ const stories = [
     id: 171,
     title: "Rể Phế Vật Một Quyền Phá Kiếm Trận",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/171-re-phe-vat-mot-quyen-pha-kiem-tran.jpg",
-    link: "dammy/171-re-phe-vat-mot-quyen-pha-kiem-tran.html",
-    type: "dammy",
+    link: "namtan/171-re-phe-vat-mot-quyen-pha-kiem-tran.html",
+    type: "namtan",
     desc: ``
   },{
     id: 172,
@@ -1214,8 +1214,8 @@ const stories = [
     id: 174,
     title: "Lần Này Tôi Không Bỏ Lỡ Em",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/174-lan-nay-toi-khong-bo-lo-em.jpg",
-    link: "dammy/174-lan-nay-toi-khong-bo-lo-em.html",
-    type: "dammy",
+    link: "namtan/174-lan-nay-toi-khong-bo-lo-em.html",
+    type: "namtan",
     desc: ``
   },{
     id: 175,
