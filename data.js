@@ -1193,8 +1193,8 @@ const stories = [
     id: 171,
     title: "Rể Phế Vật Một Quyền Phá Kiếm Trận",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/171-re-phe-vat-mot-quyen-pha-kiem-tran.jpg",
-    link: "namtan/171-re-phe-vat-mot-quyen-pha-kiem-tran.html",
-    type: "namtan",
+    link: "dammy/171-re-phe-vat-mot-quyen-pha-kiem-tran.html",
+    type: "dammy",
     desc: ``
   },{
     id: 172,
@@ -1214,8 +1214,8 @@ const stories = [
     id: 174,
     title: "Lần Này Tôi Không Bỏ Lỡ Em",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/174-lan-nay-toi-khong-bo-lo-em.jpg",
-    link: "namtan/174-lan-nay-toi-khong-bo-lo-em.html",
-    type: "namtan",
+    link: "dammy/174-lan-nay-toi-khong-bo-lo-em.html",
+    type: "dammy",
     desc: ``
   },{
     id: 175,
@@ -1349,6 +1349,62 @@ const stories = [
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/193-nong-nu-vac-cuoc-tu-tien.jpg",
     link: "cotrang/193-nong-nu-vac-cuoc-tu-tien.html",
     type: "cotrang",
+    desc: ``
+  },{
+    id: 194,
+    title: "Thái Tử Gia Đòi Nợ 50 Tệ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/194-thai-tu-gia-doi-no-50-te.jpg",
+    link: "ngontinh/194-thai-tu-gia-doi-no-50-te.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 195,
+    title: "Chàng Rể Đọc Được Bình Luận Và Cô Vợ Thầm Yêu Mười Năm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/195-chang-re-doc-duoc-binh-luan-va-co-vo-tham-yeu-muoi-nam.jpg",
+    link: "namtan/195-chang-re-doc-duoc-binh-luan-va-co-vo-tham-yeu-muoi-nam.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 196,
+    title: "Xuyên Không Thay Gả, Thần Y Vương Phi Cứu Vương Gia Tàn Phế",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/196-xuyen-khong-thay-ga-than-y-vuong-phi-cuu-vuong-gia-tan-phe.jpg",
+    link: "cotrang/196-xuyen-khong-thay-ga-than-y-vuong-phi-cuu-vuong-gia-tan-phe.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 197,
+    title: "Nữ Phụ Lật Ngược Vận Mệnh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/197-nu-phu-lat-nguoc-van-menh.jpg",
+    link: "ngontinh/197-nu-phu-lat-nguoc-van-menh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 198,
+    title: "Chủ Tịch Giấu Mặt, Vợ Cũ Hối Hận Muộn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/198-chu-tich-giau-mat-vo-cu-hoi-han-muon.jpg",
+    link: "namtan/198-chu-tich-giau-mat-vo-cu-hoi-han-muon.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 199,
+    title: "Bát Hoành Thánh Giữ Chân Quân Tử",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/199-bat-hoanh-thanh-giu-chan-quan-tu.jpg",
+    link: "cotrang/199-bat-hoanh-thanh-giu-chan-quan-tu.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 200,
+    title: "Sống Lại, Lần Này Tôi Nắm Chặt Cậu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/200-song-lai-lan-nay-toi-nam-chat-cau.jpg",
+    link: "ngontinh/200-song-lai-lan-nay-toi-nam-chat-cau.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 201,
+    title: "Giá Của Thiện Lương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/201-gia-cua-thien-luong.jpg",
+    link: "namtan/201-gia-cua-thien-luong.html",
+    type: "namtan",
     desc: ``
   },
 
