@@ -32,11 +32,11 @@
 const FACEBOOK_ADS = {
         shopee: {
             title: "Quảng cáo Shopee",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid0DYgjW3YQciETua11HEYnST2qk4NEJkUsaQR6uW9NMhoBd1kBYYFhkiriwryFkNDLl&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid09CC7tiEa4qY6prskmg1sLGeEU47bGUJMgShUUcWMwhyqvaL8xNHM5m2paa2M2Uodl&id=61594034743775"
         },
         shopeefood: {
             title: "Quảng cáo ShopeeFood",
-            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid035zrru71bvHfUXwu2PMMZ5W2cmjhcxkr3gjFisoPKBBvhRHJeZoTbULptX9mWWGdCl&id=61594034743775"
+            url: "https://www.facebook.com/permalink.php?story_fbid=pfbid027FNsRNLKU2KA7iAgDJfa4D85wz4PvLjGGSrSEpADMXkoD9rTD7MR3fYJhPCXzhnLl&id=61594034743775"
         }
     };
 
@@ -74,7 +74,7 @@ const FACEBOOK_ADS = {
     /* Phóng riêng theo chiều dọc để cắt khoảng trắng phía dưới */
     const FACEBOOK_VERTICAL_ZOOM = 1.18;
 
-const TIKTOK_URL = "https://vt.tiktok.com/ZS9aMpc1kT2EV-ye688/";
+const TIKTOK_URL = "https://shop.tiktok.com/std/t/ZS9a3et4g4cVM-cfAlj/";
     const LAZADA_URL = "";
 
     const XOI_THIT_URL = "https://tiemnhamiumiu.neocities.org/";

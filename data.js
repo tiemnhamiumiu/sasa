@@ -1406,6 +1406,69 @@ const stories = [
     link: "namtan/201-gia-cua-thien-luong.html",
     type: "namtan",
     desc: ``
+  },{
+    id: 202,
+    title: "Nghe Được Tiếng Lòng Của Lục Tổng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/202-nghe-duoc-tieng-long-cua-luc-tong.jpg",
+    link: "ngontinh/202-nghe-duoc-tieng-long-cua-luc-tong.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 203,
+    title: "Con Rể Gác Cổng Là Sói Xám",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/203-con-re-gac-cong-la-soi-xam.jpg",
+    link: "namtan/203-con-re-gac-cong-la-soi-xam.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 204,
+    title: "Nữ Phu Tử Thôn Đào Hoa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/204-nu-phu-tu-thon-dao-hoa.jpg",
+    link: "cotrang/204-nu-phu-tu-thon-dao-hoa.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 205,
+    title: "Nữ Phụ Độc Ác Nghe Được Tiếng Lòng Tổng Tài",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/205-nu-phu-doc-ac-nghe-duoc-tieng-long-tong-tai.jpg",
+    link: "ngontinh/205-nu-phu-doc-ac-nghe-duoc-tieng-long-tong-tai.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 206,
+    title: "Ninh Xuyên, Thiên Tài Ngân Huyết Đao",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/206-ninh-xuyen-thien-tai-ngan-huyet-dao.jpg",
+    link: "namtan/206-ninh-xuyen-thien-tai-ngan-huyet-dao.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 207,
+    title: "Ký Chủ Bệnh Kiều, Biểu Ca Chỉ Chọn Ta",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/207-ky-chu-benh-kieu-bieu-ca-chi-chon-ta.jpg",
+    link: "cotrang/207-ky-chu-benh-kieu-bieu-ca-chi-chon-ta.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 208,
+    title: "Mất Trí Nhớ, Tôi Gọi Thanh Mai Là Vợ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/208-mat-tri-nho-toi-goi-thanh-mai-la-vo.jpg",
+    link: "ngontinh/208-mat-tri-nho-toi-goi-thanh-mai-la-vo.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 209,
+    title: "Chồng Tôi Là Tổng Tài 28 Tuổi, Còn Tôi Mới 18",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/209-chong-toi-la-tong-tai-28-tuoi-con-toi-moi-18.jpg",
+    link: "namtan/209-chong-toi-la-tong-tai-28-tuoi-con-toi-moi-18.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 210,
+    title: "Chuế Tế Là Hoàng Đế",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/210-chue-te-la-hoang-de.jpg",
+    link: "cotrang/210-chue-te-la-hoang-de.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
