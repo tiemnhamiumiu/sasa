@@ -1469,6 +1469,69 @@ const stories = [
     link: "cotrang/210-chue-te-la-hoang-de.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 211,
+    title: "Tứ Tiểu Thư Phủ Đại Soái",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/211-tu-tieu-thu-phu-dai-soai.jpg",
+    link: "ngontinh/211-tu-tieu-thu-phu-dai-soai.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 212,
+    title: "Trẫm Về Hào Môn Giữ Nhà",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/212-tram-ve-hao-mon-giu-nha.jpg",
+    link: "namtan/212-tram-ve-hao-mon-giu-nha.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 213,
+    title: "Đốc Chủ Giả Làm Tiểu Yến",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/213-doc-chu-gia-lam-tieu-yen.jpg",
+    link: "cotrang/213-doc-chu-gia-lam-tieu-yen.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 214,
+    title: "Hôn Nhân Hợp Đồng Của Bà Hoắc",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/214-hon-nhan-hop-dong-cua-ba-hoac.jpg",
+    link: "ngontinh/214-hon-nhan-hop-dong-cua-ba-hoac.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 215,
+    title: "Xuyên Sách Tôi Chỉ Muốn Kiếm Tiền",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/215-xuyen-sach-toi-chi-muon-kiem-tien.jpg",
+    link: "namtan/215-xuyen-sach-toi-chi-muon-kiem-tien.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 216,
+    title: "Sáu Mươi Sáu Ngày Bên Chàng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/216-sau-muoi-sau-ngay-ben-chang.jpg",
+    link: "cotrang/216-sau-muoi-sau-ngay-ben-chang.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 217,
+    title: "Cuỗm 5 Tỷ Bỏ Trốn, Tôi Quay Về Bên Anh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/217-cuom-5-ty-bo-tron-toi-quay-ve-ben-anh.jpg",
+    link: "ngontinh/217-cuom-5-ty-bo-tron-toi-quay-ve-ben-anh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 218,
+    title: "Nam Chính Xui Xẻo Và Cô Nàng Ngạo Kiều",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/218-nam-chinh-xui-xeo-va-co-nang-ngao-kieu.jpg",
+    link: "namtan/218-nam-chinh-xui-xeo-va-co-nang-ngao-kieu.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 219,
+    title: "Phu Quân Phàm Nhân Của Ta Là Sát Thần",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/219-phu-quan-pham-nhan-cua-ta-la-sat-than.jpg",
+    link: "cotrang/219-phu-quan-pham-nhan-cua-ta-la-sat-than.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
