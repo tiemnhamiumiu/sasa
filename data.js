@@ -1532,6 +1532,69 @@ const stories = [
     link: "cotrang/219-phu-quan-pham-nhan-cua-ta-la-sat-than.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 220,
+    title: "Suất Duy Nhất Trong Tim Anh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/220-suat-duy-nhat-trong-tim-anh.jpg",
+    link: "ngontinh/220-suat-duy-nhat-trong-tim-anh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 221,
+    title: "Chuyến Xe Lệch 23 Năm, Tôi Vẫn Đợi Em",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/221-chuyen-xe-lech-23-nam-toi-van-doi-em.jpg",
+    link: "namtan/221-chuyen-xe-lech-23-nam-toi-van-doi-em.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 222,
+    title: "Hồ Ly Hạ Phàm, Chiến Thần Đoạt Tình Ti",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/222-ho-ly-ha-pham-chien-than-doat-tinh-ti.jpg",
+    link: "cotrang/222-ho-ly-ha-pham-chien-than-doat-tinh-ti.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 223,
+    title: "Thiên Kim Thật Không Biết Nhịn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/223-thien-kim-that-khong-biet-nhin.jpg",
+    link: "ngontinh/223-thien-kim-that-khong-biet-nhin.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 224,
+    title: "Thái Tử Xuyên Không Cùng Bốn Huynh Đệ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/224-thai-tu-xuyen-khong-cung-bon-huynh-de.jpg",
+    link: "namtan/224-thai-tu-xuyen-khong-cung-bon-huynh-de.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 225,
+    title: "Thiên Mạc Đổi Mệnh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/225-thien-mac-doi-menh.jpg",
+    link: "cotrang/225-thien-mac-doi-menh.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 226,
+    title: "Trọng Sinh, Lần Này Tớ Không Đuổi Nữa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/226-trong-sinh-lan-nay-to-khong-duoi-nua.jpg",
+    link: "ngontinh/226-trong-sinh-lan-nay-to-khong-duoi-nua.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 227,
+    title: "Trọng Sinh, Tôi Thâu Tóm Hạ Thị",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/227-trong-sinh-toi-thau-tom-ha-thi.jpg",
+    link: "namtan/227-trong-sinh-toi-thau-tom-ha-thi.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 228,
+    title: "Phu Nhân Cũng Biết Báo Ơn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/228-phu-nhan-cung-biet-bao-on.jpg",
+    link: "cotrang/228-phu-nhan-cung-biet-bao-on.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
