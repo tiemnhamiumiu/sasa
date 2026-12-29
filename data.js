@@ -1595,6 +1595,69 @@ const stories = [
     link: "cotrang/228-phu-nhan-cung-biet-bao-on.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 229,
+    title: "Tiếng Lòng Của Học Thần",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/229-tieng-long-cua-hoc-than.jpg",
+    link: "ngontinh/229-tieng-long-cua-hoc-than.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 230,
+    title: "Buông Đũa, Rời Bàn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/230-buong-dua-roi-ban.jpg",
+    link: "namtan/230-buong-dua-roi-ban.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 231,
+    title: "Nữ Quan Cưỡng Đoạt Phu Quân",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/231-nu-quan-cuong-doat-phu-quan.jpg",
+    link: "cotrang/231-nu-quan-cuong-doat-phu-quan.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 232,
+    title: "Sườn Xám Của Ông Trùm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/232-suon-xam-cua-ong-trum.jpg",
+    link: "ngontinh/232-suon-xam-cua-ong-trum.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 233,
+    title: "Tổng Tài Đi Công Lược Gái Có Chồng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/233-tong-tai-di-cong-luoc-gai-co-chong.jpg",
+    link: "namtan/233-tong-tai-di-cong-luoc-gai-co-chong.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 234,
+    title: "Vương Phi Cận Thị",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/234-vuong-phi-can-thi.jpg",
+    link: "cotrang/234-vuong-phi-can-thi.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 235,
+    title: "Xuyên Thành Người Cũ, Tôi Được Đại Lão Cưng Chiều",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/235-xuyen-thanh-nguoi-cu-toi-duoc-dai-lao-cung-chieu.jpg",
+    link: "ngontinh/235-xuyen-thanh-nguoi-cu-toi-duoc-dai-lao-cung-chieu.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 236,
+    title: "Ảnh Đế Phải Lòng Cô Giáo Sư Hàng Xóm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/236-anh-de-phai-long-co-giao-su-hang-xom.jpg",
+    link: "namtan/236-anh-de-phai-long-co-giao-su-hang-xom.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 237,
+    title: "Nữ Chiến Thần Và Tiểu Thế Tử Ham Chơi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/237-nu-chien-than-va-tieu-the-tu-ham-choi.jpg",
+    link: "cotrang/237-nu-chien-than-va-tieu-the-tu-ham-choi.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
