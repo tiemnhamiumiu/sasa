@@ -1695,27 +1695,27 @@ const stories = [
     desc: ``
   },{
     id: 243,
-    title: "",
+    title: "Nương Tử Thợ Săn Có Linh Tuyền",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/243-nuong-tu-tho-san-co-linh-tuyen.jpg",
     link: "cotrang/243-nuong-tu-tho-san-co-linh-tuyen.html",
     type: "cotrang",
     desc: ``
   },{
-    id: 234,
+    id: 235,
     title: "Tiểu Thần Toán Nhà Họ Thịnh",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/245-tieu-than-toan-nha-ho-thinh.jpg",
     link: "ngontinh/245-tieu-than-toan-nha-ho-thinh.html",
     type: "ngontinh",
     desc: ``
   },{
-    id: 235,
+    id: 236,
     title: "Nghe Được Tiếng Lòng, Chu Tổng Hết Giả Lạnh Lùng",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/246-nghe-duoc-tieng-long-chu-tong-het-gia-lanh-lung.jpg",
     link: "namtan/246-nghe-duoc-tieng-long-chu-tong-het-gia-lanh-lung.html",
     type: "namtan",
     desc: ``
   },{
-    id: 236,
+    id: 237,
     title: "Phu Quân Song Sinh Của Tố Tâm",
     image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/247-phu-quan-song-sinh-cua-to-tam.jpg",
     link: "cotrang/247-phu-quan-song-sinh-cua-to-tam.html",
