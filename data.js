@@ -1658,6 +1658,69 @@ const stories = [
     link: "cotrang/237-nu-chien-than-va-tieu-the-tu-ham-choi.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 238,
+    title: "Hàng Xóm Là Bạn Thân Anh Trai",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/238-hang-xom-la-ban-than-anh-trai.jpg",
+    link: "ngontinh/238-hang-xom-la-ban-than-anh-trai.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 239,
+    title: "Trang Cuối Chờ Em",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/239-trang-cuoi-cho-em.jpg",
+    link: "namtan/239-trang-cuoi-cho-em.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 240,
+    title: "Nhặt Được Hầu Gia Ở Nam Châu",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/240-nhat-duoc-hau-gia-o-nam-chau.jpg",
+    link: "cotrang/240-nhat-duoc-hau-gia-o-nam-chau.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 241,
+    title: "Tiểu Thư Giả Mạo Ở Học Viện Ma Pháp",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/241-tieu-thu-gia-mao-o-hoc-vien-ma-phap.jpg",
+    link: "ngontinh/241-tieu-thu-gia-mao-o-hoc-vien-ma-phap.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 242,
+    title: "Thiếu Gia Đông Bắc Khuấy Động Hào Môn",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/242-thieu-gia-dong-bac-khuay-dong-hao-mon.jpg",
+    link: "namtan/242-thieu-gia-dong-bac-khuay-dong-hao-mon.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 243,
+    title: "",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/243-nuong-tu-tho-san-co-linh-tuyen.jpg",
+    link: "cotrang/243-nuong-tu-tho-san-co-linh-tuyen.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 234,
+    title: "Tiểu Thần Toán Nhà Họ Thịnh",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/245-tieu-than-toan-nha-ho-thinh.jpg",
+    link: "ngontinh/245-tieu-than-toan-nha-ho-thinh.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 235,
+    title: "Nghe Được Tiếng Lòng, Chu Tổng Hết Giả Lạnh Lùng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/246-nghe-duoc-tieng-long-chu-tong-het-gia-lanh-lung.jpg",
+    link: "namtan/246-nghe-duoc-tieng-long-chu-tong-het-gia-lanh-lung.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 236,
+    title: "Phu Quân Song Sinh Của Tố Tâm",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/247-phu-quan-song-sinh-cua-to-tam.jpg",
+    link: "cotrang/247-phu-quan-song-sinh-cua-to-tam.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
