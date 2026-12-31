@@ -1721,6 +1721,69 @@ const stories = [
     link: "cotrang/247-phu-quan-song-sinh-cua-to-tam.html",
     type: "cotrang",
     desc: ``
+  },{
+    id: 248,
+    title: "Chồng Tôi Hóa Zombie Vẫn Nuôi Vợ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/248-chong-toi-hoa-zombie-van-nuoi-vo.jpg",
+    link: "ngontinh/248-chong-toi-hoa-zombie-van-nuoi-vo.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 249,
+    title: "Đầu Bếp Lộ Viễn Lửa Rồng Chấn Động Tokyo",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/249-dau-bep-lo-vien-lua-rong-chan-dong-tokyo.jpg",
+    link: "namtan/249-dau-bep-lo-vien-lua-rong-chan-dong-tokyo.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 250,
+    title: "Đích Nữ Cầm Đao Trấn Bắc",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/250-dich-nu-cam-dao-tran-bac.jpg",
+    link: "cotrang/250-dich-nu-cam-dao-tran-bac.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 251,
+    title: "Thiếu Gia Cố Chấp Quỳ Trước Nàng Búp Bê Tóc Vàng",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/251-thieu-gia-co-chap-quy-truoc-nang-bup-be-toc-vang.jpg",
+    link: "ngontinh/251-thieu-gia-co-chap-quy-truoc-nang-bup-be-toc-vang.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 252,
+    title: "Thẩm Tam Thiếu Trở Về Từ Biển Lửa",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/252-tham-tam-thieu-tro-ve-tu-bien-lua.jpg",
+    link: "namtan/252-tham-tam-thieu-tro-ve-tu-bien-lua.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 253,
+    title: "Vương Phi Rời Phủ",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/253-vuong-phi-roi-phu.jpg",
+    link: "cotrang/253-vuong-phi-roi-phu.html",
+    type: "cotrang",
+    desc: ``
+  },{
+    id: 254,
+    title: "Lỡ Kết Bạn Nhầm Diêm Vương",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/254-lo-ket-ban-nham-diem-vuong.jpg",
+    link: "ngontinh/254-lo-ket-ban-nham-diem-vuong.html",
+    type: "ngontinh",
+    desc: ``
+  },{
+    id: 255,
+    title: "Đứa Con Một Tạ Rưỡi Gánh Lại Cả Nhà",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/255-dua-con-mot-ta-ruoi-ganh-lai-ca-nha.jpg",
+    link: "namtan/255-dua-con-mot-ta-ruoi-ganh-lai-ca-nha.html",
+    type: "namtan",
+    desc: ``
+  },{
+    id: 256,
+    title: "Đào Yêu Và Sư Phụ Cương Thi",
+    image: "https://ia600704.us.archive.org/34/items/tiemnhamiumiu_anh1/256-dao-yeu-va-su-phu-cuong-thi.jpg",
+    link: "cotrang/256-dao-yeu-va-su-phu-cuong-thi.html",
+    type: "cotrang",
+    desc: ``
   },
 
 
